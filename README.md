@@ -21,7 +21,7 @@ The app fetches pages from HackerRank one at a time, so a long history can take 
 
 ## AI tools
 
-I used AI to get some help for syntaxes with the Java implementation and tests. After recording, I used AI to review the code, simplify error handling, remove unused files and dependencies, add test cases and write this README.
+I used AI to get some help for syntaxes with the Java implementation and tests. After recording, I used AI to review the code, remove unused files and dependencies and write this README.
 
 
 ## Note
